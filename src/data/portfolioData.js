@@ -10,6 +10,8 @@ import project2Img from '../assets/download (1).jpg';
 import project3Img from '../assets/download (4).png';
 import f1AppImg from '../assets/f1-app.png';
 import syasImg from '../assets/syas-startup.png';
+import auraAudioImg from '../assets/aura-audio.svg';
+import chronoAtelierImg from '../assets/chrono-atelier.svg';
 
 export const portfolioData = {
   about: "A brief introduction about yourself, your passions, and what you offer.",
@@ -28,6 +30,8 @@ export const portfolioData = {
     { title: "E‑commerce Development", description: "Store setup, payment integration, and conversion-focused product pages for online sales." }
   ],
   projects: [
+    { title: "AURA Audio — E-Commerce Storefront", description: "Editorial wireless audio e-commerce platform featuring category filtering, live colorway swatches, quick-view product modals, slide-out shopping bag with promo code support, and full legal & cookie preferences.", image: auraAudioImg, link: "https://aura-audio-ecommerce.vercel.app" },
+    { title: "CHRONO ATELIER — 3D Watch Configurator", description: "Interactive 3D mechanical timepiece configurator with live-ticking analog hands, 4 case & dial editions, interchangeable straps, exploded movement inspection view, and reservation bag.", image: chronoAtelierImg, link: "https://chrono-atelier-3d.vercel.app" },
     { title: "F1 Racing Dashboard", description: "A real-time Formula 1 racing dashboard featuring live race data, driver standings, lap-by-lap analytics, and interactive circuit maps — built for the ultimate motorsport fan experience.", image: f1AppImg, link: "https://f1-app-2p9b.vercel.app/" },
     { title: "SYAS — Startup Platform", description: "A modern startup company platform connecting entrepreneurs with resources, mentorship, and funding opportunities — designed to accelerate early-stage ventures from idea to launch.", image: syasImg, link: "https://syas-alpha.vercel.app" },
     { title: "Code Review AI using Firebase Studio", description: "AI-powered code review platform leveraging Firebase Studio for real-time collaboration and feedback.", image: project1Img, link: "#" },
